@@ -62,6 +62,7 @@ TRANSCRIPTS = {
   "ep-5d88dbc7-1ef0-4698-8a1f-380d4c989c13": _T + "the-change-agent.vtt",
       "ep-9c08168b-48cf-4c4f-b379-108609020111": _T + "the-storyteller.vtt",
   "ep-f3fee252-a425-443f-8005-fe09866bce59": _T + "protect-your-attention.vtt",
+  "ep-2f35781d-796a-4ffa-b75e-479ef8a1886a": _T + "the-brilliant-jerk-2026-11-30.vtt",
 }
 
 
