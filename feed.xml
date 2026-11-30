@@ -135,5 +135,18 @@ AI Generated</description>
     <pubDate>Mon, 23 Nov 2026 14:03:03 +0000</pubDate>
     <itunes:duration>268</itunes:duration>
   </item>
+  <item>
+    <title>The Brilliant Jerk</title>
+    <itunes:title>The Brilliant Jerk</itunes:title>
+    <description>Every company has one: the star performer everyone dreads working for. The chief of staff can&apos;t fire them — but the culture damage lands on their desk anyway. Marcus on translating that damage into the principal&apos;s language, giving them cover to act, and protecting the team in the meantime. With Netflix&apos;s famous rule and the three failure modes every second chair must avoid. Created by Mohit Agarwal.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1400066373183018/e6f388c5-ecfa-4f01-83ba-9b94153db154/ep-2f35781d-796a-4ffa-b75e-479ef8a1886a.mp3" length="2478654" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-2f35781d-796a-4ffa-b75e-479ef8a1886a</guid>
+    <itunes:episode>9</itunes:episode>
+    <podcast:transcript url="https://mohito91.github.io/chief-of-staff-confidential-feed/transcripts/the-brilliant-jerk-2026-11-30.vtt" type="text/vtt" language="en"/>
+    <pubDate>Mon, 30 Nov 2026 14:15:16 +0000</pubDate>
+    <itunes:duration>307</itunes:duration>
+  </item>
 </channel>
 </rss>
