@@ -148,5 +148,18 @@ AI Generated</description>
     <pubDate>Mon, 30 Nov 2026 14:15:16 +0000</pubDate>
     <itunes:duration>307</itunes:duration>
   </item>
+  <item>
+    <title>The Trusted Voice</title>
+    <itunes:title>The Trusted Voice</itunes:title>
+    <description>Trust is the currency of the chief of staff role, and it&apos;s earned in stages. Maya and Marcus trace the path from new hire to indispensable confidante: becoming a student of your boss, keeping the small promises, and telling the truth when it&apos;s uncomfortable. The episode on the relationship that makes everything else possible. Created by Mohit Agarwal.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1400066373183018/e6f388c5-ecfa-4f01-83ba-9b94153db154/ep-167ba578-cec9-4bcf-bb86-c4f480f64bdb.mp3" length="4702590" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-167ba578-cec9-4bcf-bb86-c4f480f64bdb</guid>
+    <itunes:episode>10</itunes:episode>
+    <podcast:transcript url="https://mohito91.github.io/chief-of-staff-confidential-feed/transcripts/the-trusted-voice.vtt" type="text/vtt" language="en"/>
+    <pubDate>Mon, 07 Dec 2026 14:49:56 +0000</pubDate>
+    <itunes:duration>292</itunes:duration>
+  </item>
 </channel>
 </rss>
