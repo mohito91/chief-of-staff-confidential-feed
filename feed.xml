@@ -161,5 +161,18 @@ AI Generated</description>
     <pubDate>Mon, 07 Dec 2026 14:49:56 +0000</pubDate>
     <itunes:duration>292</itunes:duration>
   </item>
+  <item>
+    <title>The Orchestrator</title>
+    <itunes:title>The Orchestrator</itunes:title>
+    <description>The org chart shows who reports to whom. The real organization runs on something else entirely. Maya and Marcus on stakeholder management: mapping the network behind the chart, separating positions from interests, and the remarkable story of how Whole Foods earned a neighborhood&apos;s trust before opening in Detroit. Conduct the orchestra you can&apos;t see. Created by Mohit Agarwal.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1400066373183018/e6f388c5-ecfa-4f01-83ba-9b94153db154/ep-9e0db8a3-7e89-4b26-8684-831c1e6181d9.mp3" length="6890622" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-9e0db8a3-7e89-4b26-8684-831c1e6181d9</guid>
+    <itunes:episode>11</itunes:episode>
+    <podcast:transcript url="https://mohito91.github.io/chief-of-staff-confidential-feed/transcripts/the-orchestrator.vtt" type="text/vtt" language="en"/>
+    <pubDate>Mon, 14 Dec 2026 14:01:55 +0000</pubDate>
+    <itunes:duration>429</itunes:duration>
+  </item>
 </channel>
 </rss>
