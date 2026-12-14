@@ -64,6 +64,7 @@ TRANSCRIPTS = {
   "ep-f3fee252-a425-443f-8005-fe09866bce59": _T + "protect-your-attention.vtt",
   "ep-2f35781d-796a-4ffa-b75e-479ef8a1886a": _T + "the-brilliant-jerk-2026-11-30.vtt",
       "ep-167ba578-cec9-4bcf-bb86-c4f480f64bdb": _T + "the-trusted-voice.vtt",
+      "ep-9e0db8a3-7e89-4b26-8684-831c1e6181d9": _T + "the-orchestrator.vtt",
 }
 
 
